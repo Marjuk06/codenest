@@ -21,9 +21,6 @@
 - **Database:** Real-time NoSQL Engine
 - **Storage:** S3-Compatible Distributed Object Store
 - **Language:** TypeScript
-## Getting Started
 
-1. **Clone the repository**
-   ```bash
-   git clone [https://github.com/Marjuk06/codenest.git](https://github.com/Marjuk06/codenest.git)
-   cd codenest
+# 👤Author
+[Marjuk Amin](https://github.com/Marjuk06)
