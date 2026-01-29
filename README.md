@@ -1,36 +1,31 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# CodeNest 🚀
 
-## Getting Started
+**CodeNest** is a modern, high-performance software distribution platform designed to showcase and deliver applications with speed and style. Built for the modern web, it combines the real-time capabilities of Firebase with the cost-effective scalability of Cloudflare R2.
 
-First, run the development server:
+![Project Status](https://img.shields.io/badge/status-active-success)
+![License](https://img.shields.io/badge/license-MIT-blue)
+![Tech](https://img.shields.io/badge/built%20with-Next.js%20%7C%20Firebase%20%7C%20R2-black)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## ✨ Key Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- **Storefront UI:** sleek, dark-themed interface with glassmorphism effects.
+- **High-Performance Storage:** Uses **Cloudflare R2** for zero-egress fee hosting of installers and high-res screenshots.
+- **Real-Time Backend:** Powered by **Firebase Firestore** for instant data retrieval and download tracking.
+- **Dynamic Gallery:** Touch-friendly screenshot viewer with lightbox support, swipe gestures, and keyboard navigation.
+- **Smart Sharing:** Native sharing integration for mobile devices with clipboard fallback for desktop.
+- **Admin Dashboard:** Secure interface for uploading apps, managing versions, and tracking metrics.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🛠️ Tech Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Framework:** [Next.js 15](https://nextjs.org/) (App Router)
+- **Styling:** Tailwind CSS
+- **Database:** Google Firebase (Firestore)
+- **Storage:** Cloudflare R2 (S3 Compatible)
+- **Language:** TypeScript
 
-## Learn More
+## 🚀 Getting Started
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. **Clone the repository**
+   ```bash
+   git clone [https://github.com/Marjuk06/codenest.git](https://github.com/Marjuk06/codenest.git)
+   cd codenest
